@@ -1,0 +1,6 @@
+/test/
+.gitignore
+README.md
+eslint.*
+/dist/
+/node_modules/
